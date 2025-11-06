@@ -1,0 +1,2 @@
+﻿  Lab_1_practica.cpp
+C:\Users\cybernetic frog\source\repos\Lab_1_practica\Lab_1_practica\Lab_1_practica.cpp(1,10): error C1853: Файл предкомпилированного заголовка "x64\Debug\Lab_1_practica.pch" создан в другой версии компилятора или предкомпилированный заголовок C++ используется из C (или наоборот).
